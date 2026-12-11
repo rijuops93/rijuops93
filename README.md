@@ -9,13 +9,23 @@ I'm currently pursuing my B.Tech in Computer Science and Engineering (AI & ML) a
 
 I enjoy working with code, understanding how systems work, and exploring ways to turn technical ideas into practical solutions. My interests lie at the intersection of software development and Artificial Intelligence, with a particular focus on building intelligent and data-driven applications.
 
-### 💻 Technical Expertise
+### 💻 Technical Stack
 
-- **Python:** Programming, problem-solving, data handling, and developing AI/ML applications.
-- **Java:** Object-Oriented Programming (OOP), core programming concepts, and application development.
-- **JavaScript:** Programming fundamentals, interactive web development, and application logic.
-- **Machine Learning:** Understanding ML algorithms, model development, data preprocessing, and model evaluation.
-- **AI & Emerging Technologies:** Exploring Deep Learning, Computer Vision, Generative AI, and Retrieval-Augmented Generation (RAG).
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
+</p>
+
+### 🤖 AI & Machine Learning
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
+</p>
+
+### 🛠️ Tools & Development
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ### 🔍 Areas of Interest
 
