@@ -40,6 +40,43 @@ I enjoy working with code, understanding how systems work, and exploring ways to
 
 I'm continuously expanding my knowledge through hands-on experimentation, personal projects, and exploring new technologies. I particularly enjoy understanding the logic behind a solution rather than just making the code work.
 
+## 🚀 Selected Projects
+
+<table>
+  <tr>
+    <th>Project</th>
+    <th>What It Explores</th>
+  </tr>
+  <tr>
+    <td>
+      <b>Recipe Generation from Food Images</b><br>
+      <a href="YOUR_REPOSITORY_LINK">View Project</a>
+    </td>
+    <td>
+      Computer Vision, Image Processing, and AI-based food recognition to explore generating recipes from food images.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Project Name 2</b><br>
+      <a href="YOUR_REPOSITORY_LINK">View Project</a>
+    </td>
+    <td>
+      Add the main technologies, concepts, and problem this project explores.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Project Name 3</b><br>
+      <a href="YOUR_REPOSITORY_LINK">View Project</a>
+    </td>
+    <td>
+      Add a short explanation of what you built and what you learned.
+    </td>
+  </tr>
+</table>
+
+
 ### ⚡ A Little Beyond Technology
 
 When I'm not coding, I enjoy following global financial markets, researching technology companies, and keeping up with developments in the AI industry.
