@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Cyberpunk Developer Portfolio Banner" />
+  <img src="assets/github-banner.png" width="100%" alt="github-banner.png" />
 </p>
 
 
