@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./github-banner.png" width="100%" alt="Sugata Chakraborty Banner">
-</p>
+![rijuops93](./github-banner.png.png)
 
 
 # Hey, I'm Sugata Chakraborty! 👋
