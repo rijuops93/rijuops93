@@ -9,7 +9,7 @@ I'm currently pursuing my B.Tech in Computer Science and Engineering (AI & ML) a
 
 I enjoy working with code, understanding how systems work, and exploring ways to turn technical ideas into practical solutions. My interests lie at the intersection of software development and Artificial Intelligence, with a particular focus on building intelligent and data-driven applications.
 
-### 💻 Technical Stack
+### 💻 Technology Stack
 
 
 ### 💻 Programming Languages
@@ -44,12 +44,38 @@ I'm continuously expanding my knowledge through hands-on experimentation, person
 
 When I'm not coding, I enjoy following global financial markets, researching technology companies, and keeping up with developments in the AI industry.
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=rijuops93&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rijuops93&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rijuops93&theme=tokyonight&hide_border=true" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=rijuops93&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+## 📈 Contribution Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rijuops93&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+
 ### 🤝 Let's Connect
 
 Always open to meaningful conversations, exchanging ideas, collaborating on interesting projects, and learning from fellow developers.
 
 - **LinkedIn:** [Your LinkedIn Profile]
-- **Email:** [Your Email Address]
+- **Email:** [chakrabortysugata2004@gmail.com]
 
 ---
 
