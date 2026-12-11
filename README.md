@@ -1,6 +1,5 @@
-
 <p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="github-banner.png" />
+  <img src="./github-banner.png" width="100%" alt="Sugata Chakraborty Banner">
 </p>
 
 
