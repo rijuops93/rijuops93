@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Cyberpunk Developer Portfolio Banner" />
+</p>
+
+
 # Hey, I'm Sugata Chakraborty! 👋
 
 ### Software Developer | AI & ML Enthusiast | Technology Explorer
